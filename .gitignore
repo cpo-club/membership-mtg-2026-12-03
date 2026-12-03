@@ -5,3 +5,4 @@
 /.quarto/
 **/*.quarto_ipynb
 membership-mtg-2026-12-03.Rproj
+.DS_Store

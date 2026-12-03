@@ -16,7 +16,9 @@ format:
     citations-hover: true
     reference-location: document
     lightbox: true
-    engine: knitr
+    logo:
+      path: include/img/CPO_Logo_new_lg.jpg
+      alt: "CPO logo"
 ---
 
 ## Agenda
@@ -149,8 +151,8 @@ format:
 
 ---
 
-::: {#fig-sky-telescope-dec-2026}
-<iframe width="1280" height="450" src="https://www.youtube.com/embed/j3oy91YrVC0?si=mykb0djnH7Td3Kk5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+::: {#fig-sky-telescope-dec-2026 fig-align="center"}
+<iframe width="560" height="315" src="https://www.youtube.com/embed/j3oy91YrVC0?si=cz92YL9Vg4hSrDzM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 @Sky-Telescope2026-vn
 :::
