@@ -123,7 +123,7 @@ format:
 
 ## Other star-struck folks
 
-![<https://groups.io/search?q=astronomy>](include/img/groups.io-astronomy.png)
+![<https://groups.io/search?q=astronomy>](include/img/groups.io-astronomy.png){width="75%"}
 
 # BFSP 2027
 
