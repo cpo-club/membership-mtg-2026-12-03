@@ -1,0 +1,160 @@
+---
+title: "Takin' care of business"
+subtitle: "CPO Membership Meeting"
+author: "Rick Gilmore"
+date: 2026-12-03
+format: 
+  revealjs:
+    bibliography: include/bib/refs.bib
+    footer: "© 2026 Rick Gilmore under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    slide-number: true
+    fig-align: center
+    code-fold: true
+    code-tools: true
+    chalkboard: true
+    link-external-icon: true
+    citations-hover: true
+    reference-location: document
+    lightbox: true
+    engine: knitr
+---
+
+## Agenda
+
+- 2027 Board of Directors
+- Thank you very much!
+- Groups.io
+- BFSP 2027
+- Fun resource
+
+## 2027 Board of Directors
+
+:::: {.columns}
+::: {.column width=50%}
+- Rick Gilmore, President
+- Peter Ahnert, Vice President
+- Jim Barber, Treasurer
+- Jim Bennett, Secretary
+:::
+::: {.column width=50%}
+- David Koslicki
+- Chris McMullen
+- Dave Reasinger
+- Mike Renne
+- Wayne Osgood
+:::
+::::
+
+## Thank you very much!
+
+- Carol Tancibok
+- Bill Gartner
+
+# Groups.io
+
+## Main list
+
+:::: {.columns}
+::: {.column width=45%}
+- <https://central-pa-observers.groups.io/g/main>
+- main\@central-pa-observers.groups.io
+- main+subscribe\@central-pa-observers.groups.io
+:::
+::: {.column width=5%}
+:::
+::: {.column width=50%}
+![](include/img/main-cpo.png){fig-align="right"}
+:::
+::::
+
+## Astrophotography list
+
+:::: {.columns}
+::: {.column width=45%}
+- <https://central-pa-observers.groups.io/g/chat>
+- astrophotography\@central-pa-observers.groups.io
+- astrophotography+subscribe\@ \ central-pa-observers.groups.io
+:::
+
+::: {.column width=5%}
+:::
+
+::: {.column width=50%}
+![](include/img/astrophotography-cpo.png){fig-align="right"}
+:::
+::::
+
+## Chat list
+
+:::: {.columns}
+::: {.column width=45%}
+- <https://central-pa-observers.groups.io/g/chat>
+- chat\@central-pa-observers.groups.io
+- chat+subscribe\@central-pa-observers.groups.io
+:::
+::: {.column width=5%}
+:::
+::: {.column width=50%}
+![](include/img/chat-cpo.png){fig-align="right"}
+:::
+::::
+
+## Features
+
+- Threaded conversations
+- Hashtags (#cal-reminder)
+- [Calendar](https://central-pa-observers.groups.io/g/main/calendar)
+  - Automated reminders
+  - RSVPs
+- Files
+
+## You control the horizontal...
+
+:::: {.columns}
+::: {.column width=45%}
+- Per-list subscription settings
+:::
+::: {.column width=5%}
+:::
+::: {.column width=50%}
+![<https://central-pa-observers.groups.io/g/main/editsub>](include/img/subscription-settings.png){fig-align="right"}
+:::
+::::
+
+## Other star-struck folks
+
+![<https://groups.io/search?q=astronomy>](include/img/groups.io-astronomy.png)
+
+# BFSP 2027
+
+## October 1-3, 2027
+
+![](include/img/bfsp-2027-calendar.png)
+
+## Many hands make light work
+
+:::: {.columns}
+::: {.column width=45%}
+- Join the planning committee!
+- Contact any member of the board
+:::
+::: {.column width=5%}
+:::
+::: {.column width=50%}
+![](include/img/i-want-you-uncle-sam.jpg)
+:::
+::::
+
+# Fun resource
+
+---
+
+::: {#fig-sky-telescope-dec-2026}
+<iframe width="1280" height="450" src="https://www.youtube.com/embed/j3oy91YrVC0?si=mykb0djnH7Td3Kk5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+@Sky-Telescope2026-vn
+:::
+
+# Resources
+
+## References
